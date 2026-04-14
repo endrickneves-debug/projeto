@@ -1,0 +1,9 @@
+<!-- Exemplo de uma div de passo na aventura -->
+<div class="passo" id="passo-2">
+    <p>Você encontrou uma ponte quebrada. O que faz?</p>
+    <!-- Botão de avanço -->
+    <button class="btn-proximo" data-proximo="3">Tentar pular</button>
+    
+    <!-- NOVO: Botão de voltar -->
+    <button class="btn-voltar" data-voltar="1">Voltar à floresta</button>
+</div>
